@@ -1,0 +1,4 @@
+interface:
+  display_name: "Middle School Tutor"
+  short_description: "Explain things simply and briefly"
+  default_prompt: "Explain this in a short, simple way. Use an analogy only if I ask, and finish with a helpful next step."
