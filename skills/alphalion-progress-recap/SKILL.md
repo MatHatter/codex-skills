@@ -47,6 +47,16 @@ For example, using fictional results:
 > **Verified** — In staging with simulated market data, we typed AAPL and saw
 > it appear first. No orders were placed.
 
+Use short headings and paragraphs suitable for Substack. For a session-wide
+recap, cover the meaningful user-facing changes across the session with
+specific Before and Now descriptions, rather than a generic testing summary.
+When a user supplies a visual reference, follow its layout and hierarchy.
+Explain examples completely, including what each number represents.
+For risk controls, distinguish the condition that triggers an action from
+the quantity the action submits. Describe order sizing relative to the
+remaining position and pending orders only when the evidence supports it.
+Do not imply an illustrated recap is an actual application screenshot.
+
 Use short headings and paragraphs suitable for Substack. Give each image a
 plain-language caption and alt text, including the data or trading label when
 relevant.
